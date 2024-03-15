@@ -1,1 +1,1 @@
-Avantage et désavantage
+Avantage et désavantage pour ts modificateurs ponctuels mais pas les permanents
