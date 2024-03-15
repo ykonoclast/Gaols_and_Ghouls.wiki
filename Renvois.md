@@ -1,0 +1,1 @@
+II.1 : renvoi à II.5 pour XP et II.4 pour jets d'attaque et combat
