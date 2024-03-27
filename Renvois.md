@@ -5,5 +5,6 @@ II.2 renvoi à V.1 pour magie et v.2 pour monstres et magie
 
 II.4 renvoi à III.4 pour les voleurs
 II.4 renvoi aux suivants VI.1
+II.4 renvoi à IV.2 pour sacs et contenants
 
 I
